@@ -116,15 +116,14 @@ btn_style = {
     "font": ("Arial", 14, "bold"),
     "relief": "flat",
     "bd": 0,
-    "cursor": "hand2",
-    "activebackground": "#45475a"
+    "cursor": "hand2"
 }
 
 btn_clear = Button(btnframe, text="C", command=clear, bg="#f38ba8", fg="#1e1e2e", activebackground="#eba0ac", **btn_style)
-btn_backspace = Button(btnframe, text="⌫", command=backspace, bg="#45475a", fg="#cdd6f4", **btn_style)
-btn_modulus = Button(btnframe, text="%", command=lambda: btn_click("%"), bg="#45475a", fg="#cdd6f4", **btn_style)
+btn_backspace = Button(btnframe, text="⌫", command=backspace, bg="#45475a", fg="#cdd6f4", activebackground="#585b70", **btn_style)
+btn_modulus = Button(btnframe, text="%", command=lambda: btn_click("%"), bg="#45475a", fg="#cdd6f4", activebackground="#585b70", **btn_style)
 btn_divide = Button(btnframe, text="/", command=lambda: btn_click("/"), bg="#89b4fa", fg="#1e1e2e", activebackground="#b4befe", **btn_style)
-btn_sqrt = Button(btnframe, text="√", command=square_root, bg="#45475a", fg="#cdd6f4", **btn_style)
+btn_sqrt = Button(btnframe, text="√", command=square_root, bg="#45475a", fg="#cdd6f4", activebackground="#585b70", **btn_style)
 
 btn_clear.grid(row=0, column=0, sticky="nsew", padx=3, pady=3)
 btn_backspace.grid(row=0, column=1, sticky="nsew", padx=3, pady=3)
@@ -136,7 +135,7 @@ btn7 = Button(btnframe, text="7", command=lambda: btn_click(7), bg="#313244", fg
 btn8 = Button(btnframe, text="8", command=lambda: btn_click(8), bg="#313244", fg="#cdd6f4", activebackground="#45475a", **btn_style)
 btn9 = Button(btnframe, text="9", command=lambda: btn_click(9), bg="#313244", fg="#cdd6f4", activebackground="#45475a", **btn_style)
 btn_multiply = Button(btnframe, text="×", command=lambda: btn_click("*"), bg="#89b4fa", fg="#1e1e2e", activebackground="#b4befe", **btn_style)
-btn_square = Button(btnframe, text="x²", command=square, bg="#45475a", fg="#cdd6f4", **btn_style)
+btn_square = Button(btnframe, text="x²", command=square, bg="#45475a", fg="#cdd6f4", activebackground="#585b70", **btn_style)
 
 btn7.grid(row=1, column=0, sticky="nsew", padx=3, pady=3)
 btn8.grid(row=1, column=1, sticky="nsew", padx=3, pady=3)
@@ -148,7 +147,7 @@ btn4 = Button(btnframe, text="4", command=lambda: btn_click(4), bg="#313244", fg
 btn5 = Button(btnframe, text="5", command=lambda: btn_click(5), bg="#313244", fg="#cdd6f4", activebackground="#45475a", **btn_style)
 btn6 = Button(btnframe, text="6", command=lambda: btn_click(6), bg="#313244", fg="#cdd6f4", activebackground="#45475a", **btn_style)
 btn_minus = Button(btnframe, text="-", command=lambda: btn_click("-"), bg="#89b4fa", fg="#1e1e2e", activebackground="#b4befe", **btn_style)
-btn_lparen = Button(btnframe, text="(", command=lambda: btn_click("("), bg="#45475a", fg="#cdd6f4", **btn_style)
+btn_lparen = Button(btnframe, text="(", command=lambda: btn_click("("), bg="#45475a", fg="#cdd6f4", activebackground="#585b70", **btn_style)
 
 btn4.grid(row=2, column=0, sticky="nsew", padx=3, pady=3)
 btn5.grid(row=2, column=1, sticky="nsew", padx=3, pady=3)
@@ -160,7 +159,7 @@ btn1 = Button(btnframe, text="1", command=lambda: btn_click(1), bg="#313244", fg
 btn2 = Button(btnframe, text="2", command=lambda: btn_click(2), bg="#313244", fg="#cdd6f4", activebackground="#45475a", **btn_style)
 btn3 = Button(btnframe, text="3", command=lambda: btn_click(3), bg="#313244", fg="#cdd6f4", activebackground="#45475a", **btn_style)
 btn_plus = Button(btnframe, text="+", command=lambda: btn_click("+"), bg="#89b4fa", fg="#1e1e2e", activebackground="#b4befe", **btn_style)
-btn_rparen = Button(btnframe, text=")", command=lambda: btn_click(")"), bg="#45475a", fg="#cdd6f4", **btn_style)
+btn_rparen = Button(btnframe, text=")", command=lambda: btn_click(")"), bg="#45475a", fg="#cdd6f4", activebackground="#585b70", **btn_style)
 
 btn1.grid(row=3, column=0, sticky="nsew", padx=3, pady=3)
 btn2.grid(row=3, column=1, sticky="nsew", padx=3, pady=3)
